@@ -13,6 +13,8 @@ React / Next.js / PHP / MySQL を使用して開発したWebアプリケーシ�
 - PHP
 - MySQL
 - Tailwind CSS
+- illustrator
+
 
 ## 主な機能
 - キャラクターとの会話形式のストーリー進行
